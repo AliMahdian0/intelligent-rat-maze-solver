@@ -1,0 +1,40 @@
+# Backup files
+*.bak
+*.backup
+*~
+bak/  # Backup folder
+
+# ModelSim/QuestaSim files
+*.mti
+*.mpf
+*.wlf
+work/
+transcript
+vsim.wlf
+modelsim_logs/  # ModelSim compilation reports
+
+# Output files
+data/result/result.txt
+data/result/result_readable.txt
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+__MACOSX/
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
+
